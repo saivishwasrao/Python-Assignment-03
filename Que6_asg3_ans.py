@@ -1,10 +1,11 @@
+from sys import getsizeof
 def main():
 
     a = input("enter a value :")
 
     print ("data type :",type(a))
     print("memory address :",id(a))
-    print("size  :",len(a))
+    print("size  :",getsizeof(a))
    
 
 
